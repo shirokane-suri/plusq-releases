@@ -1,31 +1,31 @@
-# セキュリティポリシー
+# Security Policy
 
-plusq は接続情報や認証情報を扱う SQL クライアントです。セキュリティを重視しており、脆弱性の報告に感謝します。
+plusq is a SQL client that handles connection and authentication credentials. We take security seriously and appreciate reports of vulnerabilities.
 
-## 脆弱性の報告
+## Reporting a Vulnerability
 
-**脆弱性は公開の Issue に書かないでください。**
+**Do not report vulnerabilities in public Issues.**
 
-以下のいずれかの非公開チャネルで報告してください:
+Please report through one of the following private channels:
 
-1. **GitHub Private Vulnerability Reporting**（推奨）
-   このリポジトリの [Security → Report a vulnerability](https://github.com/shirokane-suri/plusq-releases/security/advisories/new) から報告できます。
-2. **メール**: dev@shirokane-suri.com
+1. **GitHub Private Vulnerability Reporting** (recommended)
+   You can report from [Security → Report a vulnerability](https://github.com/shirokane-suri/plusq-releases/security/advisories/new) in this repository.
+2. **Email**: dev@shirokane-suri.com
 
-報告には以下を含めてください:
+Please include the following in your report:
 
-- 影響を受ける plusq のバージョンと OS
-- 脆弱性の種類と影響範囲
-- 再現手順（可能なら最小限の PoC）
-- 想定される攻撃シナリオ
+- The affected plusq version and OS
+- The type of vulnerability and its scope of impact
+- Steps to reproduce (a minimal PoC if possible)
+- The anticipated attack scenario
 
-## 対応の流れ
+## Response Process
 
-- **3 営業日以内**に受領を確認します。
-- 内容を検証し、影響度を評価します。
-- 修正版のリリース後に、報告者のクレジット（希望する場合）とともに公開します。
+- We will acknowledge receipt **within 3 business days**.
+- We will validate the report and assess its severity.
+- After releasing a fix, we will publish it along with credit to the reporter (if desired).
 
-## 対象範囲
+## Scope
 
-- 最新のリリース版が対象です。旧バージョンへのバックポートは行わない場合があります。
-- ご自身の環境・アカウント・データの範囲内で検証してください。第三者のデータやサービスへのアクセスは行わないでください。
+- Only the latest release is in scope. We may not backport fixes to older versions.
+- Please test only within the scope of your own environment, accounts, and data. Do not access third-party data or services.

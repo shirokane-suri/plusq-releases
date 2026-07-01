@@ -1,48 +1,48 @@
 # plusq
 
-**plusq** は、PostgreSQL と BigQuery をファーストクラスに扱う **macOS ネイティブの SQL / BigQuery クライアント**です。クエリを書く → 結果を見る → 分析・可視化する → 保存する、という日々のワークフローの摩擦を最小化することを目指しています。
+**plusq** is a **macOS-native SQL / BigQuery client** that treats PostgreSQL and BigQuery as first-class citizens. It aims to minimize the friction in your daily workflow: write a query → view the results → analyze and visualize → save.
 
-> このリポジトリは **配布（Releases）とユーザーサポート（Issues）専用**です。製品のソースコードは含まれていません。
+> This repository is **dedicated to distribution (Releases) and user support (Issues)**. It does not contain the product's source code.
 
 ---
 
-## ダウンロード
+## Download
 
-最新版は [**Releases**](../../releases/latest) から取得できます。
+You can get the latest version from [**Releases**](../../releases/latest).
 
-| プラットフォーム | ファイル |
+| Platform | File |
 |---|---|
 | macOS (Apple Silicon) | `plusq-<version>-arm64.dmg` |
 | macOS (Intel) | `plusq-<version>.dmg` |
 
-macOS 版はすべて Apple の公証（Notarization）済みです。ダウンロード後、`.dmg` を開いて `plusq.app` を Applications フォルダにドラッグしてください。
+All macOS builds are notarized by Apple. After downloading, open the `.dmg` and drag `plusq.app` into your Applications folder.
 
-購入・価格・体験版については **[製品サイト](https://plusq-lp.vercel.app/)** をご覧ください。
+For purchasing, pricing, and trial information, see the **[product site](https://plusq-lp.vercel.app/)**.
 
-## 自動アップデート
+## Automatic Updates
 
-plusq はアプリ内から自動でアップデートを確認します（この Releases を参照します）。手動で最新版を確認したい場合は上記 Releases ページを開いてください。
+plusq checks for updates automatically from within the app (it references these Releases). If you want to check for the latest version manually, open the Releases page above.
 
-## 問題を報告する
+## Reporting Problems
 
-不具合を見つけたら [**Issues**](../../issues/new/choose) から報告してください。アプリ内の「問題を報告」からもこのページに遷移します。
+If you find a bug, please report it via [**Issues**](../../issues/new/choose). The in-app "Report a Problem" action also brings you to this page.
 
-- 🐞 バグ報告: [バグ報告テンプレート](../../issues/new?template=bug_report.yml)
-- 💡 機能リクエスト: [機能リクエストテンプレート](../../issues/new?template=feature_request.yml)
-- 💬 使い方の質問: [Discussions](../../discussions)
-- 🔒 セキュリティ上の問題: [SECURITY.md](SECURITY.md) を参照（**公開 Issue には書かないでください**）
-- 💳 購入・ライセンス・返金: [製品サイトのサポート窓口](https://plusq-lp.vercel.app/)
+- 🐞 Bug report: [Bug report template](../../issues/new?template=bug_report.yml)
+- 💡 Feature request: [Feature request template](../../issues/new?template=feature_request.yml)
+- 💬 Usage questions: [Discussions](../../discussions)
+- 🔒 Security issues: See [SECURITY.md](SECURITY.md) (**do not post these in public Issues**)
+- 💳 Purchases, licenses, refunds: [Support desk on the product site](https://plusq-lp.vercel.app/)
 
-報告の際は [行動規範（Code of Conduct）](CODE_OF_CONDUCT.md) に従ってください。
+When reporting, please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
-## ライセンス
+## License
 
-plusq は商用のプロプライエタリソフトウェアです。バイナリの利用は [エンドユーザー使用許諾契約（EULA）](LICENSE) に基づきます。
+plusq is commercial, proprietary software. Use of the binaries is governed by the [End User License Agreement (EULA)](LICENSE).
 
-## リンク
+## Links
 
-- 製品サイト: https://plusq-lp.vercel.app/
-- 変更履歴: [CHANGELOG.md](CHANGELOG.md)
+- Product site: https://plusq-lp.vercel.app/
+- Changelog: [CHANGELOG.md](CHANGELOG.md)
 
 ---
 

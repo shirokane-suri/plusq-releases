@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 💬 使い方の質問・相談
+  - name: 💬 Usage questions & discussion
     url: https://github.com/shirokane-suri/plusq-releases/discussions
-    about: バグではない使い方の質問やアイデアの相談は Discussions へお願いします。
-  - name: 🔒 セキュリティ上の問題の報告
+    about: For usage questions or ideas that aren't bugs, please use Discussions.
+  - name: 🔒 Report a security issue
     url: https://github.com/shirokane-suri/plusq-releases/security/advisories/new
-    about: 脆弱性は公開 Issue ではなく、こちらの非公開フォームから報告してください（SECURITY.md 参照）。
-  - name: 💳 購入・ライセンス・返金のお問い合わせ
+    about: Report vulnerabilities via this private form, not public Issues (see SECURITY.md).
+  - name: 💳 Purchase, license & refund inquiries
     url: https://plusq-lp.vercel.app/
-    about: 購入、ライセンスキー、返金に関するお問い合わせは製品サイトのサポート窓口へ。
+    about: For purchases, license keys, and refunds, contact the support desk on the product site.

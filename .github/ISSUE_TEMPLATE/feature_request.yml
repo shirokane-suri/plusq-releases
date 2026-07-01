@@ -1,48 +1,48 @@
-name: 💡 機能リクエスト
-description: plusq への新機能・改善の提案
+name: 💡 Feature Request
+description: Suggest a new feature or improvement for plusq
 title: "[Feature]: "
 labels: ["enhancement", "needs-triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        提案ありがとうございます。どんな課題を解決したいのかを中心に教えてください。
+        Thanks for the suggestion. Please focus on the problem you want to solve.
 
   - type: checkboxes
     id: preflight
     attributes:
-      label: 事前確認
+      label: Pre-flight checklist
       options:
-        - label: 既存の Issue / Discussions を検索し、重複がないことを確認しました
+        - label: I searched existing Issues / Discussions and confirmed there are no duplicates
           required: true
 
   - type: textarea
     id: problem
     attributes:
-      label: 解決したい課題・背景
-      description: どんな場面で困っているか、なぜ必要かを具体的に。
+      label: Problem / background to solve
+      description: Describe concretely where you run into trouble and why this is needed.
     validations:
       required: true
 
   - type: textarea
     id: proposal
     attributes:
-      label: 提案する解決策
-      description: どう動くと嬉しいか。UI のイメージがあれば添えてください。
+      label: Proposed solution
+      description: How would you like it to work? Include a UI sketch if you have one.
     validations:
       required: true
 
   - type: textarea
     id: alternatives
     attributes:
-      label: 検討した代替案・現在の回避策
+      label: Alternatives considered / current workarounds
     validations:
       required: false
 
   - type: textarea
     id: context
     attributes:
-      label: 補足
-      description: 参考リンク、類似ツールの事例など。
+      label: Additional context
+      description: Reference links, examples from similar tools, etc.
     validations:
       required: false
