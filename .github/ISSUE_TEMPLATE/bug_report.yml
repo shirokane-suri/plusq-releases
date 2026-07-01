@@ -1,0 +1,105 @@
+name: 🐞 バグ報告
+description: plusq の不具合を報告する
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        報告ありがとうございます。再現に必要な情報を教えてください。
+        **接続情報・認証情報・機密データは貼り付けないでください。**
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: 事前確認
+      options:
+        - label: 既存の Issue を検索し、重複がないことを確認しました
+          required: true
+        - label: これはセキュリティ上の脆弱性ではありません（脆弱性は SECURITY.md の手順で報告します）
+          required: true
+        - label: 最新版の plusq で再現することを確認しました
+          required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: plusq のバージョン
+      description: メニューの「plusq について」で確認できます。
+      placeholder: "例: 1.2.0"
+    validations:
+      required: true
+
+  - type: input
+    id: macos
+    attributes:
+      label: macOS のバージョン
+      placeholder: "例: macOS 15.5 (Sequoia)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: arch
+    attributes:
+      label: Mac の種類
+      options:
+        - Apple Silicon (M1/M2/M3 など)
+        - Intel
+        - わからない
+    validations:
+      required: true
+
+  - type: dropdown
+    id: datasource
+    attributes:
+      label: 関係するデータソース
+      description: 複数関係する場合は主なものを選び、詳細を本文に書いてください。
+      options:
+        - PostgreSQL
+        - BigQuery
+        - SQLite
+        - DuckDB
+        - MySQL
+        - Snowflake
+        - SSH トンネル経由の接続
+        - データソースに依存しない / 不明
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 何が起きましたか？
+      description: 発生した事象を具体的に記述してください。
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: 再現手順
+      description: 手順を番号付きで。可能なら最小限の再現手順を。
+      placeholder: |
+        1. ...
+        2. ...
+        3. エラーが表示される
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待する挙動
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: ログ・スクリーンショット
+      description: |
+        エラーメッセージ、スクリーンショット、ログを添付してください。
+        **接続文字列・パスワード・トークン・実データはマスクしてください。**
+      render: shell
+    validations:
+      required: false
