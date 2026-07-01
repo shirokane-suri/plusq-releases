@@ -1,56 +1,60 @@
-plusq エンドユーザー使用許諾契約（EULA）
-plusq End User License Agreement
+plusq End User License Agreement (EULA)
 
 Copyright (c) 2026 Shirokane Suri, LLC. All rights reserved.
 
-本契約は、Shirokane Suri, LLC（以下「当社」）が提供するソフトウェア "plusq"
-（実行可能なバイナリおよび付随するドキュメントを含み、以下「本ソフトウェア」）の
-使用条件を定めるものです。本ソフトウェアをインストールまたは使用することにより、
-利用者は本契約に同意したものとみなされます。
+This Agreement sets out the terms of use for the software "plusq" (including the
+executable binaries and accompanying documentation; the "Software") provided by
+Shirokane Suri, LLC (the "Company"). By installing or using the Software, the
+user is deemed to have agreed to this Agreement.
 
 --------------------------------------------------------------------------------
 
-1. 使用許諾
-   当社は、有効なライセンスキーを保有する利用者に対し、本ソフトウェアを最大 3 台の
-   デバイスにインストールして使用する、非独占的かつ譲渡不能な権利を付与します。
-   体験版（トライアル）は評価目的に限り、期限付きで使用できます。
+1. License Grant
+   The Company grants the user, who holds a valid license key, a non-exclusive
+   and non-transferable right to install and use the Software on up to 3 devices.
+   The trial version may be used for evaluation purposes only, for a limited
+   period.
 
-2. 制限事項
-   利用者は以下を行ってはなりません。
-   (a) 本ソフトウェアの複製、再配布、貸与、販売、サブライセンス
-   (b) リバースエンジニアリング、逆コンパイル、逆アセンブル（適用法で明示的に
-       許容される範囲を除く）
-   (c) 著作権表示その他の権利表示の削除・改変
-   (d) ライセンス認証機構の回避・無効化
+2. Restrictions
+   The user must not:
+   (a) copy, redistribute, lend, sell, or sublicense the Software;
+   (b) reverse engineer, decompile, or disassemble the Software (except to the
+       extent expressly permitted by applicable law);
+   (c) remove or alter any copyright or other proprietary notices;
+   (d) circumvent or disable the license authentication mechanism.
 
-3. アップデート
-   購入には購入日から一定期間（製品ページに明示）のアップデートが含まれます。
-   期間経過後も購入済みバージョンは引き続き使用できます。
+3. Updates
+   A purchase includes updates for a certain period from the date of purchase
+   (as stated on the product page). After that period, the purchased version may
+   continue to be used.
 
-4. 所有権
-   本ソフトウェアは販売されるものではなく、使用許諾されるものです。本ソフトウェアに
-   関する一切の権利・権原・利益は当社に帰属します。
+4. Ownership
+   The Software is licensed, not sold. All rights, title, and interest in and to
+   the Software remain with the Company.
 
-5. データとプライバシー
-   本ソフトウェアはローカルで動作し、利用者が指定したデータソースに接続します。
-   接続情報・認証情報の管理は利用者の責任で行うものとします。
+5. Data and Privacy
+   The Software runs locally and connects to data sources specified by the user.
+   The user is responsible for managing their connection details and credentials.
 
-6. 保証の否認
-   本ソフトウェアは「現状有姿」で提供され、明示黙示を問わず、商品性、特定目的への
-   適合性、非侵害を含むいかなる保証も伴いません。
+6. Disclaimer of Warranty
+   The Software is provided "as is," without warranty of any kind, whether express
+   or implied, including but not limited to warranties of merchantability, fitness
+   for a particular purpose, and non-infringement.
 
-7. 責任の制限
-   適用法が許容する最大限の範囲において、当社は本ソフトウェアの使用または使用不能に
-   起因するいかなる間接的・付随的・特別・結果的損害についても責任を負いません。
+7. Limitation of Liability
+   To the maximum extent permitted by applicable law, the Company shall not be
+   liable for any indirect, incidental, special, or consequential damages arising
+   out of the use of, or inability to use, the Software.
 
-8. 契約の終了
-   利用者が本契約に違反した場合、本使用許諾は自動的に終了します。終了時、利用者は
-   本ソフトウェアの使用を停止し、すべての複製を削除しなければなりません。
+8. Termination
+   This license terminates automatically if the user breaches this Agreement. Upon
+   termination, the user must cease using the Software and delete all copies.
 
-9. 準拠法
-   本契約は日本法に準拠し、これに従って解釈されます。
+9. Governing Law
+   This Agreement is governed by and construed in accordance with the laws of Japan.
 
 --------------------------------------------------------------------------------
 
-本ソフトウェアのソースコードは非公開であり、本 EULA はバイナリの使用のみを対象と
-します。購入・返金・ライセンスに関するお問い合わせは製品サイトのサポート窓口まで。
+The source code of the Software is not public, and this EULA covers use of the
+binaries only. For inquiries about purchases, refunds, or licensing, please
+contact the support desk on the product site.
