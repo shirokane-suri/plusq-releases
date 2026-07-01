@@ -17,7 +17,7 @@
 
 macOS 版はすべて Apple の公証（Notarization）済みです。ダウンロード後、`.dmg` を開いて `plusq.app` を Applications フォルダにドラッグしてください。
 
-購入・価格・体験版については **[製品サイト](https://shirokane-suri.com/plusq)** をご覧ください。<!-- TODO: 確定した LP の URL に差し替え -->
+購入・価格・体験版については **[製品サイト](https://plusq-lp.vercel.app/)** をご覧ください。
 
 ## 自動アップデート
 
@@ -31,7 +31,7 @@ plusq はアプリ内から自動でアップデートを確認します（こ�
 - 💡 機能リクエスト: [機能リクエストテンプレート](../../issues/new?template=feature_request.yml)
 - 💬 使い方の質問: [Discussions](../../discussions)
 - 🔒 セキュリティ上の問題: [SECURITY.md](SECURITY.md) を参照（**公開 Issue には書かないでください**）
-- 💳 購入・ライセンス・返金: [製品サイトのサポート窓口](https://shirokane-suri.com/plusq)<!-- TODO: LP のサポート URL に差し替え -->
+- 💳 購入・ライセンス・返金: [製品サイトのサポート窓口](https://plusq-lp.vercel.app/)
 
 報告の際は [行動規範（Code of Conduct）](CODE_OF_CONDUCT.md) に従ってください。
 
@@ -41,7 +41,7 @@ plusq は商用のプロプライエタリソフトウェアです。バイナ�
 
 ## リンク
 
-- 製品サイト: https://shirokane-suri.com/plusq <!-- TODO: LP の URL に差し替え -->
+- 製品サイト: https://plusq-lp.vercel.app/
 - 変更履歴: [CHANGELOG.md](CHANGELOG.md)
 
 ---

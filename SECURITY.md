@@ -10,7 +10,7 @@ plusq は接続情報や認証情報を扱う SQL クライアントです。セ
 
 1. **GitHub Private Vulnerability Reporting**（推奨）
    このリポジトリの [Security → Report a vulnerability](https://github.com/shirokane-suri/plusq-releases/security/advisories/new) から報告できます。
-2. **メール**: security@shirokane-suri.com <!-- TODO: 運用するメールアドレスを確認・作成 -->
+2. **メール**: dev@shirokane-suri.com
 
 報告には以下を含めてください:
 
