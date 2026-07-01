@@ -1,59 +1,59 @@
-name: 🐞 バグ報告
-description: plusq の不具合を報告する
+name: 🐞 Bug Report
+description: Report a problem with plusq
 title: "[Bug]: "
 labels: ["bug", "needs-triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        報告ありがとうございます。再現に必要な情報を教えてください。
-        **接続情報・認証情報・機密データは貼り付けないでください。**
+        Thanks for reporting. Please share the information needed to reproduce the issue.
+        **Do not paste connection details, credentials, or sensitive data.**
 
   - type: checkboxes
     id: preflight
     attributes:
-      label: 事前確認
+      label: Pre-flight checklist
       options:
-        - label: 既存の Issue を検索し、重複がないことを確認しました
+        - label: I searched existing Issues and confirmed there are no duplicates
           required: true
-        - label: これはセキュリティ上の脆弱性ではありません（脆弱性は SECURITY.md の手順で報告します）
+        - label: This is not a security vulnerability (vulnerabilities are reported via the process in SECURITY.md)
           required: true
-        - label: 最新版の plusq で再現することを確認しました
+        - label: I confirmed the issue reproduces on the latest version of plusq
           required: false
 
   - type: input
     id: version
     attributes:
-      label: plusq のバージョン
-      description: メニューの「plusq について」で確認できます。
-      placeholder: "例: 1.2.0"
+      label: plusq version
+      description: You can find this under "About plusq" in the menu.
+      placeholder: "e.g. 1.2.0"
     validations:
       required: true
 
   - type: input
     id: macos
     attributes:
-      label: macOS のバージョン
-      placeholder: "例: macOS 15.5 (Sequoia)"
+      label: macOS version
+      placeholder: "e.g. macOS 15.5 (Sequoia)"
     validations:
       required: true
 
   - type: dropdown
     id: arch
     attributes:
-      label: Mac の種類
+      label: Mac type
       options:
-        - Apple Silicon (M1/M2/M3 など)
+        - Apple Silicon (M1/M2/M3, etc.)
         - Intel
-        - わからない
+        - Not sure
     validations:
       required: true
 
   - type: dropdown
     id: datasource
     attributes:
-      label: 関係するデータソース
-      description: 複数関係する場合は主なものを選び、詳細を本文に書いてください。
+      label: Data source involved
+      description: If multiple are involved, choose the primary one and describe the details in the body.
       options:
         - PostgreSQL
         - BigQuery
@@ -61,45 +61,45 @@ body:
         - DuckDB
         - MySQL
         - Snowflake
-        - SSH トンネル経由の接続
-        - データソースに依存しない / 不明
+        - Connection via SSH tunnel
+        - Not data-source specific / unknown
     validations:
       required: true
 
   - type: textarea
     id: what-happened
     attributes:
-      label: 何が起きましたか？
-      description: 発生した事象を具体的に記述してください。
+      label: What happened?
+      description: Describe the behavior you observed in concrete terms.
     validations:
       required: true
 
   - type: textarea
     id: repro
     attributes:
-      label: 再現手順
-      description: 手順を番号付きで。可能なら最小限の再現手順を。
+      label: Steps to reproduce
+      description: Numbered steps. A minimal reproduction if possible.
       placeholder: |
         1. ...
         2. ...
-        3. エラーが表示される
+        3. An error is shown
     validations:
       required: true
 
   - type: textarea
     id: expected
     attributes:
-      label: 期待する挙動
+      label: Expected behavior
     validations:
       required: false
 
   - type: textarea
     id: logs
     attributes:
-      label: ログ・スクリーンショット
+      label: Logs / screenshots
       description: |
-        エラーメッセージ、スクリーンショット、ログを添付してください。
-        **接続文字列・パスワード・トークン・実データはマスクしてください。**
+        Attach error messages, screenshots, or logs.
+        **Please mask connection strings, passwords, tokens, and real data.**
       render: shell
     validations:
       required: false

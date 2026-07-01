@@ -1,48 +1,48 @@
-# Contributor Covenant 行動規範
+# Contributor Covenant Code of Conduct
 
-## 私たちの誓い
+## Our Pledge
 
-私たちはメンバー、コントリビューター、およびリーダーとして、年齢、体格、目に見える・見えない障害、民族性、性的特徴、性自認および性表現、経験の程度、教育、社会経済的地位、国籍、容姿、人種、カースト、肌の色、宗教、性的指向にかかわらず、コミュニティへの参加が誰にとってもハラスメントのない体験となることを誓います。
+We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.
 
-私たちは、オープンで、歓迎的で、多様性を尊重し、包摂的で、健全なコミュニティに貢献する形で行動し、交流することを誓います。
+We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
 
-## 私たちの基準
+## Our Standards
 
-コミュニティにとって前向きな環境に貢献する行動の例:
+Examples of behavior that contributes to a positive environment for our community include:
 
-* 他者への共感と優しさを示す
-* 異なる意見・視点・経験を尊重する
-* 建設的なフィードバックを与え、また快く受け入れる
-* 自らの過ちの影響を受けた人々に責任を持って謝罪し、その経験から学ぶ
-* 個人だけでなくコミュニティ全体にとって最善なことに焦点を当てる
+* Demonstrating empathy and kindness toward other people
+* Being respectful of differing opinions, viewpoints, and experiences
+* Giving and gracefully accepting constructive feedback
+* Accepting responsibility and apologizing to those affected by our mistakes, and learning from the experience
+* Focusing on what is best not just for us as individuals, but for the overall community
 
-容認されない行動の例:
+Examples of unacceptable behavior include:
 
-* 性的な言葉・画像の使用、あらゆる種類の性的な注目や誘い
-* 荒らし、侮辱的・軽蔑的なコメント、個人的または政治的な攻撃
-* 公的または私的なハラスメント
-* 明示的な許可なく、住所やメールアドレスなど他者の私的情報を公開すること
-* 職業上の場において不適切と合理的に判断されるその他の行為
+* The use of sexualized language or imagery, and sexual attention or advances of any kind
+* Trolling, insulting or derogatory comments, and personal or political attacks
+* Public or private harassment
+* Publishing others' private information, such as a physical or email address, without their explicit permission
+* Other conduct which could reasonably be considered inappropriate in a professional setting
 
-## 執行の責任
+## Enforcement Responsibilities
 
-コミュニティのリーダーは、容認される行動の基準を明確にし執行する責任を負い、不適切・脅迫的・攻撃的・有害と判断した行動に対して、適切かつ公正な是正措置を講じます。
+Community leaders are responsible for clarifying and enforcing our standards of acceptable behavior and will take appropriate and fair corrective action in response to any behavior that they deem inappropriate, threatening, offensive, or harmful.
 
-## 適用範囲
+## Scope
 
-本行動規範は、コミュニティのすべての空間に適用され、また個人がコミュニティを公的に代表する場合にも適用されます。
+This Code of Conduct applies within all community spaces, and also applies when an individual is officially representing the community in public spaces.
 
-## 執行
+## Enforcement
 
-虐待的・ハラスメント的・その他容認されない行動は、執行を担う担当者へ以下の連絡先から報告できます:
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at the following contact:
 
 **dev@shirokane-suri.com**
 
-すべての申し立ては速やかかつ公正に審査・調査されます。コミュニティのリーダーは、報告者のプライバシーと安全を尊重する義務を負います。
+All complaints will be reviewed and investigated promptly and fairly. Community leaders are obligated to respect the privacy and security of the reporter of any incident.
 
-## 帰属
+## Attribution
 
-本行動規範は [Contributor Covenant][homepage] バージョン 2.1 から引用しています。
+This Code of Conduct is adapted from the [Contributor Covenant][homepage], version 2.1.
 https://www.contributor-covenant.org/version/2/1/code_of_conduct.html
 
 [homepage]: https://www.contributor-covenant.org

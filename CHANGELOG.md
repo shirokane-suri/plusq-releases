@@ -1,18 +1,18 @@
-# 変更履歴 / Changelog
+# Changelog
 
-本ファイルは plusq のリリースごとの変更点を記録します。
-形式は [Keep a Changelog](https://keepachangelog.com/ja/1.1.0/) に準拠し、
-バージョニングは [Semantic Versioning](https://semver.org/lang/ja/) に従います。
+This file records the changes in each release of plusq.
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/).
 
-各リリースの詳細は [Releases](../../releases) も参照してください。
+See [Releases](../../releases) for the details of each release.
 
 ## [Unreleased]
 
 ### Added
-- 初回公開リリースの準備
+- Preparation for the initial public release
 
 <!--
-リリース時のテンプレート:
+Template for releases:
 
 ## [1.0.0] - 2026-XX-XX
 ### Added
